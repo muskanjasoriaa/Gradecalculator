@@ -7,10 +7,10 @@ def calculate_grade(marks):
     elif marks >= 7.5:
         return "B"
 
-    elif marks >= 60:
+    elif marks >= 6.0:
         return "C"
 
-    elif marks >= 40:
+    elif marks >= 4.0:
         return "D"
 
     else:
